@@ -1,5 +1,3 @@
-# Support Status
-
 The extension works on these IIIF websites? (as of v0.1.6)
 
 |Website|Works?|Example|
@@ -20,7 +18,7 @@ The extension works on these IIIF websites? (as of v0.1.6)
 |World Digital Library|Yes|[test](https://www.wdl.org/en/item/19477/)|
 |Yale Center for British Art|Yes|[test](http://collections.britishart.yale.edu/vufind/Record/1665464)|
 
-#### IIIF Sites In Japan
+#### IIIF Websites In Japan
 
 |Website|Works?|Example|
 |---|---|---|
