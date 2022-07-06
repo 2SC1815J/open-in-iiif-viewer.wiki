@@ -1,0 +1,61 @@
+日本国内におけるIIIF対応サイトについて、ブラウザ拡張機能「[Open in IIIF Viewer](https://github.com/2SC1815J/open-in-iiif-viewer/)」の動作可否を挙げる。
+
+参考のため、リストは機関種別ごとに公開日（試験公開日を含む）順にしている。
+
+|機関種別|名称|動作可否<sup>[[1]](#footnote1)</sup>|例|公開日|
+|---|---|---|---|---|
+|国立図書館|国立国会図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://dl.ndl.go.jp/info:ndljp/pid/1287963)|2018-05-15|
+|国立図書館|ジャパンサーチ|:heavy_check_mark: Yes|[test](https://jpsearch.go.jp/item/dignl-2585098)|2019-02-27|
+|国立公文書館|国立公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.digital.archives.go.jp/DAS/pickup/view/detail/detailArchives/0101000000/0000000003/00)|2021-03-22|
+|博物館|国立科学博物館 科博IIIFデータセット|:heavy_check_mark: Yes|[test](https://iiif.kahaku.go.jp/list/show/?manifest=4b787726-6cbb-419d-bb2e-cf10bb321f26#viewer)|2021-03-30|
+|博物館|国立科学博物館 矢田部良吉デジタルアーカイブ|:x: No<sup>[[2]](#footnote2)</sup>|[test](https://dex.kahaku.go.jp/yatabe/archives/nmns_na2015-08-24-211)|2021-03-30|
+|博物館・研究機関|国立文化財機構 e国宝|:heavy_check_mark: Yes|[test](https://emuseum.nich.go.jp/detail?content_base_id=100614)|2022-02-01|
+|研究機関|国文研データセット簡易Web閲覧|:heavy_check_mark: Yes|[test](https://www2.dhii.jp/nijl_opendata/openimages.php)|2016-05-01|
+|研究機関|大正新脩大藏經図像データベース:SAT大正蔵図像DB|:heavy_minus_sign: No<sup>[[4]](#footnote4)</sup>|[test](https://dzkimgs.l.u-tokyo.ac.jp/SATi/images.php)|2016-05-19?|
+|研究機関|国デコ Image Wall|N/A|[test](http://lab.ndl.go.jp/dhii/kunidecoview/)|2016-08-08?|
+|研究機関|人文学オープンデータ共同利用センター 日本古典籍データセット|:heavy_check_mark: Yes|[test](http://codh.rois.ac.jp/pmjt/book/200014778/)|2016-11-10|
+|研究機関|国立国語研究所 日本語史研究資料|:heavy_check_mark: Yes|[test](https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=wajisyoransyo)|2016-12-28|
+|研究機関|国文学研究資料館 新日本古典籍総合データベース|:heavy_check_mark: Yes|[test](https://kotenseki.nijl.ac.jp/biblio/200010512/viewer/1)|2017-04-27|
+|研究機関|国立情報学研究所 『東洋文庫所蔵』貴重書デジタルアーカイブ |:heavy_check_mark: Yes|[test](http://dsr.nii.ac.jp/toyobunko/VIII-5-B2-7/V-1/)|2017-07-27|
+|研究機関|万暦版大蔵経（嘉興蔵）デジタル版|:x: No|[test](https://dzkimgs.l.u-tokyo.ac.jp/utlib_kakouzou/001_1/0005)|2017-08-30|
+|研究機関|SAT大蔵経テキストデータベース2018|:heavy_minus_sign: No<sup>[[4]](#footnote4)</sup>|[test](https://21dzk.l.u-tokyo.ac.jp/SAT2018/master30.php)|2018-03-30|
+|研究機関|国立歴史民俗博物館 ［聆涛閣集古帖］|:x: No|[test](https://khirin-i.rekihaku.ac.jp/mirador/shuko.html)|2018-05-25|
+|研究機関|国立極地研究所デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ads.nipr.ac.jp/image/pics/980190962)|2019-08-01<sup>[[5]](#footnote5)</sup>|
+|研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31|
+|研究機関|国立歴史民俗博物館 khirin-a|:x: No|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|
+|大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06|
+|大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07|
+|大学|東京大学学術資産等アーカイブズ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23|
+|大学|島根大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.shimane-u.ac.jp/content/ja/2294)|2018-01-30|
+|大学|高野山大学 高野山アーカイブ|:x: No|[test](https://archives.koyasan-u.ac.jp/view/resource/210003?keyword=)|2018-03-15|
+|大学|九州大学附属図書館 九大コレクション|:heavy_check_mark: Yes|[test](https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD820&bibid=411740)|2018-04-16|
+|大学|佐賀大学附属図書館 小城藩日記データベース|:heavy_check_mark: Yes|[test](https://crch.dl.saga-u.ac.jp/nikki/viewer.php?id=35439)|2018-04-23|
+|大学|近畿大学貴重資料デジタルアーカイブ|:x: No|[test](https://kda.clib.kindai.ac.jp/rarematerials/view/rarematerials/10390367)|2018-05-07|
+|大学|千葉大学学術リソースコレクション|:heavy_check_mark: Yes|[test](https://alc.chiba-u.jp/c-arc/koisho.shtml)|2018-09-10|
+|大学|関西大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.iiif.ku-orcas.kansai-u.ac.jp/books/002720906#?page=1)|2019-03-27|
+|大学|佛教大学図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://bird.bukkyo-u.ac.jp/collections/chujohime-01/)|2019-08-19|
+|大学|琉球大学附属図書館 琉球･沖縄関係貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot00101/1)|2020-04-01|
+|大学|広島修道大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.shudo-u.ac.jp/ja/search/item/99?title=%E4%BD%9B%E8%98%AD%E8%A5%BF%E6%B3%95%E5%BE%8B%E6%9B%B8)|2020-12-10|
+|大学|佐賀大学附属図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.dl.saga-u.ac.jp/collection/detail/?id=664)|2021-02-15|
+|大学|同志社大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dgcl.doshisha.ac.jp/digital/collections/MD00000380/)|2021-07-01|
+|大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16|
+|大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|
+|大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?|
+|大学・公立図書館|同志社大学・京都府立図書館共同事業／京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|
+|公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01|
+|公立図書館|練馬区立稲荷山図書館 稲荷山アーカイブ|:heavy_check_mark: Yes|[test](http://archive.inariyama-lib.jp/mirador/1/)|2018-03-27|
+|公立図書館|佐賀県立図書館データベース|:heavy_check_mark: Yes|[test](https://www.sagalibdb.jp/iiifviewer/?uid=02000027)|2019-03-25|
+|公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|
+|公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14|
+|企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|
+|有志|Cultural Japan|:heavy_check_mark: Yes / :x: No|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01|
+
+<a id="footnote1">1</a>: 2022年7月6日現在
+
+<a id="footnote2">2</a>: 他1件（「[南方熊楠デジタルアーカイブ](https://dex.kahaku.go.jp/kumagusu)」）のIIIF対応アーカイブが存在し、動作可否は同様。
+
+<a id="footnote3">3</a>: 他60件弱（「[東京大学学術資産等アーカイブズポータル](https://da.dl.itc.u-tokyo.ac.jp/portal/collection)」参照）のIIIF対応アーカイブ等が存在し、動作可否は同様。
+
+<a id="footnote4">4</a>: 外部のIIIFビューワで開く必要性が低い。
+
+<a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
