@@ -20,6 +20,7 @@
 |研究機関|万暦版大蔵経（嘉興蔵）デジタル版|:x: No|[test](https://dzkimgs.l.u-tokyo.ac.jp/utlib_kakouzou/001_1/0005)|2017-08-30|
 |研究機関|SAT大蔵経テキストデータベース2018|:heavy_minus_sign: No<sup>[[4]](#footnote4)</sup>|[test](https://21dzk.l.u-tokyo.ac.jp/SAT2018/master30.php)|2018-03-30|
 |研究機関|国立歴史民俗博物館 ［聆涛閣集古帖］|:x: No|[test](https://khirin-i.rekihaku.ac.jp/mirador/shuko.html)|2018-05-25|
+|研究機関|華北交通アーカイブ|:heavy_check_mark: Yes|[test](http://codh.rois.ac.jp/north-china-railway/photograph/3901-029093-0.html)|2019-02-12|
 |研究機関|国立極地研究所デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ads.nipr.ac.jp/image/pics/980190962)|2019-08-01<sup>[[5]](#footnote5)</sup>|
 |研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31|
 |研究機関|国立歴史民俗博物館 khirin-a|:x: No|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|
