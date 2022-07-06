@@ -44,6 +44,7 @@
 |大学・公立図書館|同志社大学・京都府立図書館共同事業／京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01|
 |公立図書館|練馬区立稲荷山図書館 稲荷山アーカイブ|:heavy_check_mark: Yes|[test](http://archive.inariyama-lib.jp/mirador/1/)|2018-03-27|
+|公立図書館|秋田県立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.apl.pref.akita.jp/lib/item/00010001/ref-C-438040)|2018?|
 |公立図書館|佐賀県立図書館データベース|:heavy_check_mark: Yes|[test](https://www.sagalibdb.jp/iiifviewer/?uid=02000027)|2019-03-25|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14|
