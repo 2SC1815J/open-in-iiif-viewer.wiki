@@ -26,7 +26,7 @@
 |研究機関|国立歴史民俗博物館 khirin-a|:x: No|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06|
 |大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07|
-|大学|東京大学学術資産等アーカイブズ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23|
+|大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23|
 |大学|島根大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.shimane-u.ac.jp/content/ja/2294)|2018-01-30|
 |大学|高野山大学 高野山アーカイブ|:x: No|[test](https://archives.koyasan-u.ac.jp/view/resource/210003?keyword=)|2018-03-15|
 |大学|九州大学附属図書館 九大コレクション|:heavy_check_mark: Yes|[test](https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD820&bibid=411740)|2018-04-16|
@@ -35,6 +35,7 @@
 |大学|千葉大学学術リソースコレクション|:heavy_check_mark: Yes|[test](https://alc.chiba-u.jp/c-arc/koisho.shtml)|2018-09-10|
 |大学|関西大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.iiif.ku-orcas.kansai-u.ac.jp/books/002720906#?page=1)|2019-03-27|
 |大学|岡山大学附属図書館 古文献ギャラリー|:heavy_check_mark: Yes|[test](https://ousar.lib.okayama-u.ac.jp/ikedake/komonjo/ja/1)|2019-03-29|
+|大学|東京大学学術資産等アーカイブズポータル|:heavy_check_mark: Yes|[test](https://da.dl.itc.u-tokyo.ac.jp/portal/assets/e465d443-335a-4fe7-8c1d-4b155e7be2af)|2019-06-17|
 |大学|佛教大学図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://bird.bukkyo-u.ac.jp/collections/chujohime-01/)|2019-08-19|
 |大学|北海道大学北方資料データベース|:heavy_check_mark: Yes|[test](https://www2.lib.hokudai.ac.jp/cgi-bin/hoppodb/record.cgi?id=0A002810000000000)|2020-03-25|
 |大学|琉球大学附属図書館 琉球･沖縄関係貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot00101/1)|2020-04-01|
@@ -43,6 +44,7 @@
 |大学|一橋大学機関リポジトリ|:heavy_check_mark: Yes|[test](https://hdl.handle.net/10086/41135)|2021-04?|
 |大学|同志社大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dgcl.doshisha.ac.jp/digital/collections/MD00000380/)|2021-07-01|
 |大学|早稲田大学文化資源データベース IIIF対応資料データベース(演劇博物館)|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%22149%22,%22id%22:%22149:99%22})|2021-07-07|
+|大学|慶應義塾大学附属研究所斯道文庫 宮内庁書陵部収蔵漢籍集覧|:heavy_check_mark: Yes|[test](https://db2.sido.keio.ac.jp/kanseki/T_bib_body.php?no=006659)|2021-10-08|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16|
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?|
@@ -52,12 +54,13 @@
 |公立図書館|秋田県立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.apl.pref.akita.jp/lib/item/00010001/ref-C-438040)|2018?|
 |公立図書館|沖縄県立図書館 貴重資料デジタル書庫|:heavy_check_mark: Yes|[test](https://www.library.pref.okinawa.jp/item/index-1108338170_1003884457.html)|2018?|
 |公立図書館|佐賀県立図書館データベース|:heavy_check_mark: Yes|[test](https://www.sagalibdb.jp/iiifviewer/?uid=02000027)|2019-03-25|
+|公立図書館|台東区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1310615100/1310615100100010/mp000380)|2022-01-10|
 |公立図書館|青森県立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.plib.pref.aomori.lg.jp/archives/detail?cls=collect_01&pkey=10203134020)|2022-02-22|
 |公立図書館|北海道立図書館 北方資料デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www3.library.pref.hokkaido.jp/digitallibrary/da/detail?libno=11&data_id=100-5088-1)|?|
 |公立図書館|栃木県立図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://kensaku.lib.pref.tochigi.lg.jp/item/index-1102372896.html)|?|
 |公立図書館|埼玉県立図書館デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www.lib.pref.saitama.jp/item/index-1116932888.html)|?|
 |公立図書館|奈良県立図書情報館 まほろばデジタルライブラリー|:heavy_check_mark: Yes|[test](https://meta01.library.pref.nara.jp/opac/repository/repo/138061/)|?|
-|公立図書館・文書館等|徳島県文化の森総合公園 とくしまデジタルアーカイブ |:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|
+|公立図書館|徳島県立図書館デジタルライブラリ 所蔵絵図・地図|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|
 |公立図書館・公文書館等|とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14|
@@ -68,7 +71,7 @@
 
 <a id="footnote2">2</a>: 他1件（「[南方熊楠デジタルアーカイブ](https://dex.kahaku.go.jp/kumagusu)」）のIIIF対応アーカイブが存在し、動作可否は同様。
 
-<a id="footnote3">3</a>: 他60件弱（「[東京大学学術資産等アーカイブズポータル](https://da.dl.itc.u-tokyo.ac.jp/portal/collection)」参照）のIIIF対応アーカイブ等が存在し、動作可否は同様。
+<a id="footnote3">3</a>: 東京大学学術資産等アーカイブズ共用サーバでは、この他、55件のコレクションが52件の個別のOmeka Sサイトとして公開されている（医学系研究科・医学部の4コレクションが1つの「医学図書館デジタル史料室」サイトで公開されているため、コレクション件数とサイト数が一致しない）（東京大学附属図書館[コレクション](https://www.lib.u-tokyo.ac.jp/ja/library/contents/collection)参照）。これらのサイトは類似したUIを有し、「Open in IIIF Viewer」が動作する。東京大学学術資産等アーカイブズ共用サーバ外には、「[東京大学文書館デジタル・アーカイブ](https://uta.u-tokyo.ac.jp/uta/s/da/document/e98ffd20b72558d98dac855ea0f151d6)」/「[工学史料キュレーションデータベース](https://curation.library.t.u-tokyo.ac.jp/s/db/record/31b9b7fe-6564-4df7-9480-0129df908b60)」/「[作物学研究室アーカイブズ ](https://electra.lib.a.u-tokyo.ac.jp/crops/s/photos/item/236)」/「[Digital Cultural Heritage](https://dch.iii.u-tokyo.ac.jp/s/dch/record/7c7e546b-e918-49e1-aa4f-d91282e28793)」サイトがあり（東京大学学術資産等アーカイブズポータル[コレクション](https://da.dl.itc.u-tokyo.ac.jp/portal/collection)参照）、それぞれの動作可否は、No/Yes/Yes/Yesである。
 
 <a id="footnote4">4</a>: 外部のIIIFビューワで開く必要性が低い。
 
