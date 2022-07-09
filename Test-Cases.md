@@ -24,7 +24,7 @@ In addition to the test cases in the [README](https://github.com/2SC1815J/open-i
 |[Harvard University Digital Collections](https://iiif.io/guides/guides/library.harvard.edu/)|:x: No|[test](https://id.lib.harvard.edu/digital_collections/990009601400203941_RAD.SCHL:23186784)|
 |[Huntington Digital Library](https://iiif.io/guides/guides/hdl.huntington.org/)|:heavy_check_mark: Yes|[test](https://hdl.huntington.org/digital/collection/p15150coll7/id/246/rec/1)|
 |[Indigenous Digital Archive](https://iiif.io/guides/guides/omeka.dlcs-ida.org/)|N/A<sup>[[3]](#footnote3)</sup>|N/A|
-|[Internet Archive](https://iiif.io/guides/guides/archive.org/)|:x: No<sup>[[2]](#footnote2)</sup>|[test](https://archive.org/details/b29000427_0001/page/n13/mode/2up)|
+|[Internet Archive](https://iiif.io/guides/guides/archive.org/)|:heavy_check_mark: Yes|[test](https://archive.org/details/mma_irises_436528)|
 |[J. Paul Getty Trust](https://iiif.io/guides/guides/search.getty.edu/)|:heavy_check_mark: Yes|[test](https://www.getty.edu/art/collection/object/1043WQ)|
 |[Leiden University](https://iiif.io/guides/guides/universiteitleiden.nl/)|:heavy_check_mark: Yes|[test](https://digitalcollections.universiteitleiden.nl/view/item/1526417)|
 |[Library of Congress](https://iiif.io/guides/guides/loc.gov/)|:heavy_check_mark: Yes|[test](https://www.loc.gov/item/2015561754/)|
@@ -35,7 +35,7 @@ In addition to the test cases in the [README](https://github.com/2SC1815J/open-i
 |[North Carolina State University Libraries](https://iiif.io/guides/guides/d.lib.ncsu.edu/)|:heavy_check_mark: Yes|[test](https://d.lib.ncsu.edu/collections/catalog/0002030)|
 |[Northwestern University](https://iiif.io/guides/guides/digitalcollections.library.northwestern.edu/)|:heavy_check_mark: Yes|[test](https://digitalcollections.library.northwestern.edu/items/acade440-58a1-45bb-8842-0c7bb79511af)|
 |[Princeton University Art Museum](https://iiif.io/guides/guides/artmuseum.princeton.edu/)|:heavy_check_mark: Yes|[test](https://artmuseum.princeton.edu/collections/objects/9231)|
-|[Princeton University Libraries](https://iiif.io/guides/guides/dpul.princeton.edu/)|:x: No|[test](https://dpul.princeton.edu/picturesque/catalog/6m311v670)|
+|[Princeton University Libraries](https://iiif.io/guides/guides/dpul.princeton.edu/)|:heavy_check_mark: Yes|[test](https://dpul.princeton.edu/picturesque/catalog/6m311v670)|
 |[Qatar National Library](https://iiif.io/guides/guides/qdl.qa/)|:heavy_check_mark: Yes|[test](https://www.qdl.qa/en/archive/81055/vdc_100000001491.0x000066)|
 |[Smithsonian Institute](https://iiif.io/guides/guides/collections.si.edu/)|:x: No|[test](https://collections.si.edu/search/detail/edanmdm:chndm_1901-39-3160)|
 |[Smithsonian National Zoo](https://iiif.io/guides/guides/nationalzoo.si.edu/)|:heavy_check_mark: Yes|[test](https://nationalzoo.si.edu/object/siris_jul_137058)|
@@ -55,9 +55,9 @@ In addition to the test cases in the [README](https://github.com/2SC1815J/open-i
 |[Yale Center for British Art](https://iiif.io/guides/guides/collections.britishart.yale.edu/)|:heavy_check_mark: Yes|[test](https://collections.britishart.yale.edu/catalog/tms:34)|
 |[Yale Peabody Museum](https://iiif.io/guides/guides/collections.peabody.yale.edu/)|:heavy_check_mark: Yes|[test](https://collections.peabody.yale.edu/search/Record/YPM-VP-003222)|
 |[Yale University Art Gallery](https://iiif.io/guides/guides/artgallery.yale.edu/)|:heavy_check_mark: Yes|[test](https://artgallery.yale.edu/collections/objects/97450)|
-|[Yale University Library](https://iiif.io/guides/guides/collections.library.yale.edu/)|:x: No|[test](https://collections.library.yale.edu/catalog/2052913)|
+|[Yale University Library](https://iiif.io/guides/guides/collections.library.yale.edu/)|:heavy_check_mark: Yes|[test](https://collections.library.yale.edu/catalog/2052913)|
 
-<a id="footnote1">1</a>: As of July 5th, 2022.
+<a id="footnote1">1</a>: As of July 10th, 2022, with v0.1.13.
 
 <a id="footnote2">2</a>: The link to the IIIF Manifest is not presented to the user.
 
