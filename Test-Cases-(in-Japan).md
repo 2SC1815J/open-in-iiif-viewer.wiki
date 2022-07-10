@@ -41,6 +41,7 @@
 |大学|琉球大学附属図書館 琉球･沖縄関係貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot00101/1)|2020-04-01||
 |大学|広島修道大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.shudo-u.ac.jp/ja/search/item/99?title=%E4%BD%9B%E8%98%AD%E8%A5%BF%E6%B3%95%E5%BE%8B%E6%9B%B8)|2020-12-10||
 |大学|佐賀大学附属図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.dl.saga-u.ac.jp/collection/detail/?id=664)|2021-02-15||
+|大学|東北大学東北アジア研究センター 地域研究デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archives.cneas.tohoku.ac.jp/collection/eapub/4885)|2021-03-31|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|一橋大学機関リポジトリ|:heavy_check_mark: Yes|[test](https://hdl.handle.net/10086/41135)|2021-04?||
 |大学|同志社大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dgcl.doshisha.ac.jp/digital/collections/MD00000380/)|2021-07-01||
 |大学|早稲田大学文化資源データベース IIIF対応資料データベース(演劇博物館)|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%22149%22,%22id%22:%22149:99%22})|2021-07-07||
@@ -81,6 +82,7 @@
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02||
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
+|公益財団法人|渋沢栄一記念財団情報資源センター 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
 
 <a id="footnote1">1</a>: 2022年7月10日現在、v0.1.13を使用した場合。
