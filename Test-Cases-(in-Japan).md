@@ -48,6 +48,10 @@
 |大学|明治学院歴史資料館デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1372055100/1372055100200020/mp02008790/)|2022-01-24|ADEAC|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|跡見学園女子大学図書館 百人一首コレクション|:heavy_check_mark: Yes|[test](http://atdailib2.atomi.ac.jp/repo/repository/hyakunin/0000000002/)|?||
+|大学|白百合女子大学図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://opac.shirayuri.ac.jp/lib/resources/dspace/41776/)|?||
+|大学|青山学院資料センター 明治期キリスト教関係図書|:heavy_check_mark: Yes|[test](https://www.agulin.aoyama.ac.jp/repo/repository/collections/13401//)|?||
+|大学|駒澤大学 電子貴重書庫|:heavy_check_mark: Yes|[test](http://repo.komazawa-u.ac.jp/opac/repository/collections/)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
@@ -73,6 +77,7 @@
 |公立図書館・公文書館等|とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
+|博物館|神奈川県立金沢文庫 国宝 金沢文庫文書データベース|:heavy_check_mark: Yes|[test](https://kanazawabunko-db.pen-kanagawa.ed.jp/item/375)|2022-04-02||
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02||
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
