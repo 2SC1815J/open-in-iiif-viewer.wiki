@@ -22,6 +22,7 @@
 |研究機関|国立歴史民俗博物館 ［聆涛閣集古帖］|:x: No|[test](https://khirin-i.rekihaku.ac.jp/mirador/shuko.html)|2018-05-25||
 |研究機関|華北交通アーカイブ|:heavy_check_mark: Yes|[test](http://codh.rois.ac.jp/north-china-railway/photograph/3901-029093-0.html)|2019-02-12||
 |研究機関|国立極地研究所デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ads.nipr.ac.jp/image/pics/980190962)|2019-08-01<sup>[[5]](#footnote5)</sup>|外部不可<sup>[[6]](#footnote6)</sup>|
+|研究機関|奈良文化財研究所 史的文字データベース連携検索システム|:heavy_check_mark: Yes|[test](https://mojiportal.nabunken.go.jp/ja/)|2020-03-29||
 |研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31||
 |研究機関|国立歴史民俗博物館 khirin-a|:heavy_check_mark: Yes|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|一部は外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
@@ -39,13 +40,16 @@
 |大学|佛教大学図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://bird.bukkyo-u.ac.jp/collections/chujohime-01/)|2019-08-19||
 |大学|北海道大学北方資料データベース|:heavy_check_mark: Yes|[test](https://www2.lib.hokudai.ac.jp/cgi-bin/hoppodb/record.cgi?id=0A002810000000000)|2020-03-25||
 |大学|琉球大学附属図書館 琉球･沖縄関係貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot00101/1)|2020-04-01||
+|大学|東京農工大学科学博物館 デジタルアーカイブ蚕糸学術コレクション|:heavy_check_mark: Yes|[test](https://archives.tuat-museum.org/item-link/2018-u-0001)|2020-10-15||
 |大学|広島修道大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.shudo-u.ac.jp/ja/search/item/99?title=%E4%BD%9B%E8%98%AD%E8%A5%BF%E6%B3%95%E5%BE%8B%E6%9B%B8)|2020-12-10||
 |大学|佐賀大学附属図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.dl.saga-u.ac.jp/collection/detail/?id=664)|2021-02-15||
 |大学|東北大学東北アジア研究センター 地域研究デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archives.cneas.tohoku.ac.jp/collection/eapub/4885)|2021-03-31|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|一橋大学機関リポジトリ|:heavy_check_mark: Yes|[test](https://hdl.handle.net/10086/41135)|2021-04?||
 |大学|同志社大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dgcl.doshisha.ac.jp/digital/collections/MD00000380/)|2021-07-01||
 |大学|早稲田大学文化資源データベース IIIF対応資料データベース(演劇博物館)|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%22149%22,%22id%22:%22149:99%22})|2021-07-07||
+|大学|東京大学地震火山史料連携研究機構 地震史料集テキストデータベース|:heavy_check_mark: Yes|[test](https://materials.utkozisin.org/articles/detail?id=J0600532)|2021-09-30||
 |大学|慶應義塾大学附属研究所斯道文庫 宮内庁書陵部収蔵漢籍集覧|:heavy_check_mark: Yes|[test](https://db2.sido.keio.ac.jp/kanseki/T_bib_body.php?no=006659)|2021-10-08||
+|大学|東京大学史料編纂所 正保琉球国絵図デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[8]](#footnote8)</sup>|[test](https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu/item/10001)|2021-12-06||
 |大学|明治学院歴史資料館デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1372055100/1372055100200020/mp02008790/)|2022-01-24|ADEAC|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|外部不可<sup>[[6]](#footnote6)</sup>|
@@ -82,14 +86,16 @@
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02||
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
-|公益財団法人|渋沢栄一記念財団情報資源センター 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
+|公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
+|公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
+|JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
 
 <a id="footnote1">1</a>: 2022年7月10日現在、v0.1.13を使用した場合。
 
-<a id="footnote2">2</a>: 他1件（「[南方熊楠デジタルアーカイブ](https://dex.kahaku.go.jp/kumagusu)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
+<a id="footnote2">2</a>: 国立科学博物館では、他1件（「[南方熊楠デジタルアーカイブ](https://dex.kahaku.go.jp/kumagusu)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
 
-<a id="footnote3">3</a>: 東京大学学術資産等アーカイブズ共用サーバでは、この他、55件のコレクションが52件の個別のOmeka Sサイトとして公開されている（医学系研究科・医学部の4コレクションが1つの「医学図書館デジタル史料室」サイトで公開されているため、コレクション件数とサイト数が一致しない）（東京大学附属図書館[コレクション](https://www.lib.u-tokyo.ac.jp/ja/library/contents/collection)参照）。これらのサイトは類似したUIを有し、「Open in IIIF Viewer」が動作する。東京大学学術資産等アーカイブズ共用サーバ外には、「[東京大学文書館デジタル・アーカイブ](https://uta.u-tokyo.ac.jp/uta/s/da/document/e98ffd20b72558d98dac855ea0f151d6)」/「[工学史料キュレーションデータベース](https://curation.library.t.u-tokyo.ac.jp/s/db/record/31b9b7fe-6564-4df7-9480-0129df908b60)」/「[作物学研究室アーカイブズ ](https://electra.lib.a.u-tokyo.ac.jp/crops/s/photos/item/236)」/「[Digital Cultural Heritage](https://dch.iii.u-tokyo.ac.jp/s/dch/record/7c7e546b-e918-49e1-aa4f-d91282e28793)」サイトがあり（東京大学学術資産等アーカイブズポータル[コレクション](https://da.dl.itc.u-tokyo.ac.jp/portal/collection)参照）、それぞれの動作可否は、No/Yes/Yes/Yesである。
+<a id="footnote3">3</a>: [東京大学学術資産等アーカイブズ共用サーバ](https://iiif.dl.itc.u-tokyo.ac.jp/repo/)では、この他、53件のコレクション／アーカイブが個別のOmeka Sサイトとして公開されている。これらのサイトは類似したUIを有し、「Open in IIIF Viewer」が動作する。また、「[電子展示『捃拾帖』](https://kunshujo.dl.itc.u-tokyo.ac.jp/)」/「[デジタル源氏物語](https://genji.dl.itc.u-tokyo.ac.jp/)」/「[ピラネージ画像データベース（拡張版）](https://piranesi.dl.itc.u-tokyo.ac.jp/)」といったサイトも公開されており、おおむね「Open in IIIF Viewer」が動作する。東京大学学術資産等アーカイブズ共用サーバ外には、「[東京大学文書館デジタル・アーカイブ](https://uta.u-tokyo.ac.jp/uta/s/da/document/e98ffd20b72558d98dac855ea0f151d6)」/「[工学史料キュレーションデータベース](https://curation.library.t.u-tokyo.ac.jp/s/db/record/31b9b7fe-6564-4df7-9480-0129df908b60)」/「[作物学研究室アーカイブズ](https://electra.lib.a.u-tokyo.ac.jp/crops/s/photos/item/236)」/「[Digital Cultural Heritage](https://dch.iii.u-tokyo.ac.jp/s/dch/record/7c7e546b-e918-49e1-aa4f-d91282e28793)」サイトがあり（東京大学学術資産等アーカイブズポータル[コレクション](https://da.dl.itc.u-tokyo.ac.jp/portal/collection)参照）、それぞれの動作可否は、No/Yes/Yes/Yesである。
 
 <a id="footnote4">4</a>: 外部のIIIFビューワで開く必要性が低い。
 
@@ -98,3 +104,5 @@
 <a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
+
+<a id="footnote8">8</a>: 東京大学史料編纂所では、他1件（「[倭寇図巻デジタルアーカイブ](https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
