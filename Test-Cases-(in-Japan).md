@@ -23,8 +23,9 @@
 |研究機関|華北交通アーカイブ|:heavy_check_mark: Yes|[test](http://codh.rois.ac.jp/north-china-railway/photograph/3901-029093-0.html)|2019-02-12||
 |研究機関|国立極地研究所デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ads.nipr.ac.jp/image/pics/980190962)|2019-08-01<sup>[[5]](#footnote5)</sup>|外部不可<sup>[[6]](#footnote6)</sup>|
 |研究機関|奈良文化財研究所 史的文字データベース連携検索システム|:heavy_check_mark: Yes|[test](https://mojiportal.nabunken.go.jp/ja/)|2020-03-29||
-|研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31||
+|研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No<sup>[[9]](#footnote9)</sup>|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31||
 |研究機関|国立歴史民俗博物館 khirin-a|:heavy_check_mark: Yes|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|一部は外部不可<sup>[[6]](#footnote6)</sup>|
+|研究機関|デジタル台風：地上気象観測原簿アーカイブ|:heavy_check_mark: Yes|[test](http://agora.ex.nii.ac.jp/digital-typhoon/genbo/)|2020-11-16||
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
 |大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07||
 |大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23||
@@ -106,3 +107,5 @@
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
 <a id="footnote8">8</a>: 東京大学史料編纂所では、他1件（「[倭寇図巻デジタルアーカイブ](https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
+
+<a id="footnote9">9</a>: 国際日本文化研究センターでは、他2件（「[絵巻物データベース](https://lapis.nichibun.ac.jp/ema/List)」「[高畠華宵大正ロマン館所蔵近代日本大衆雑誌図像データベース](https://iiif.nichibun.ac.jp/TKB/)」）のIIIF対応アーカイブが存在し、いずれも「Open in IIIF Viewer」は動作しない。
