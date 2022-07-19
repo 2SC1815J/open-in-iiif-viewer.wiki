@@ -67,12 +67,12 @@
 |公立図書館|佐賀県立図書館データベース|:heavy_check_mark: Yes|[test](https://www.sagalibdb.jp/iiifviewer/?uid=02000027)|2019-03-25||
 |公立図書館|広島市立中央図書館 広島市立図書館貴重資料アーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3410015100/3410015100200020/mp21000290)|2020-02-01|ADEAC|
 |公立図書館|千葉市 千葉市地域情報デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1210015200/1210015200100010/mp000010)|2021-03-01|ADEAC|
-|公立図書館|福岡県立図書館デジタルライブラリ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/Html/UniversalViewer/4000115100/4000115100100010/NIPPON_01)|2021-03-29|ADEAC|
+|公立図書館|福岡県立図書館デジタルライブラリ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4000115100/4000115100100010/mp010010)|2021-03-29|ADEAC|
 |公立図書館|郡山市立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720315100/0720315100200010/mp0204000200)|2021-12-02|ADEAC|
 |公立図書館|台東区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1310615100/1310615100100010/mp000380)|2022-01-10|ADEAC|
 |公立図書館|会津若松市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720215100/0720215100100010/mp010010)|2022-02-15|ADEAC|
 |公立図書館|青森県立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.plib.pref.aomori.lg.jp/archives/detail?cls=collect_01&pkey=10203134020)|2022-02-22||
-|公立図書館|那須町立図書館 那須町デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/Html/Mirador/0940715100/0940715100200020/10015/)|2022-03-25|ADEAC, 外部不可<sup>[[6]](#footnote6)</sup>|
+|公立図書館|那須町立図書館 那須町デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0940715100/0940715100200020/mp200150/)|2022-03-25|ADEAC, 外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|銚子市 銚子市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220205150/1220205150200010/mp010534/)|2022-04-01|ADEAC|
 |公立図書館|町田市 町田デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1320905100/1320905100200020/mp100050)|2022-04-01|ADEAC|
 |公立図書館|北海道立図書館 北方資料デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www3.library.pref.hokkaido.jp/digitallibrary/da/detail?libno=11&data_id=100-5088-1)|?||
@@ -83,6 +83,7 @@
 |公立図書館・公文書館等|とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
+|資料館|飯塚市歴史資料館 飯塚市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4020505100/4020505100400010/mp2000010)|?|ADEAC|
 |博物館|神奈川県立金沢文庫 国宝 金沢文庫文書データベース|:heavy_check_mark: Yes|[test](https://kanazawabunko-db.pen-kanagawa.ed.jp/item/375)|2022-04-02||
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02||
@@ -102,7 +103,7 @@
 
 <a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
 
-<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。
+<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。那須町デジタルアーカイブは、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のURLからは閲覧できない。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
