@@ -60,6 +60,7 @@
 |大学|白百合女子大学図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://opac.shirayuri.ac.jp/lib/resources/dspace/41776/)|?||
 |大学|青山学院資料センター 明治期キリスト教関係図書|:heavy_check_mark: Yes|[test](https://www.agulin.aoyama.ac.jp/repo/repository/collections/13401//)|?||
 |大学|駒澤大学 電子貴重書庫|:heavy_check_mark: Yes|[test](http://repo.komazawa-u.ac.jp/opac/repository/collections/)|?|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|早稲田大学文化資源データベース 古典籍総合データベース|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%2219%22,%22id%22:%22190573;1%22})|?||
 |大学|早稲田大学文化資源データベース クリップビュー|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/vm-view.html?arg=%7B%22clipping_id%22:%220a72489277f3ea99363d891eee3462a4%22%7D)|?||
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
