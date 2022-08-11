@@ -24,7 +24,7 @@
 |研究機関|国立極地研究所デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ads.nipr.ac.jp/image/pics/980190962)|2019-08-01<sup>[[5]](#footnote5)</sup>|外部不可<sup>[[6]](#footnote6)</sup>|
 |研究機関|奈良文化財研究所 史的文字データベース連携検索システム|:heavy_check_mark: Yes|[test](https://mojiportal.nabunken.go.jp/ja/)|2020-03-29||
 |研究機関|国際日本文化研究センター 吉田初三郎式鳥瞰図データベース|:x: No<sup>[[9]](#footnote9)</sup>|[test](https://iiif.nichibun.ac.jp/YSD/detail/005558341.html)|2020-03-31||
-|研究機関|国立歴史民俗博物館 khirin-a|:heavy_check_mark: Yes|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|一部は外部不可<sup>[[6]](#footnote6)</sup>|
+|研究機関|国立歴史民俗博物館 khirin-a|:heavy_check_mark: Yes|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|~~一部は外部不可~~<sup>[[6]](#footnote6)</sup>|
 |研究機関|物質・材料研究機構 材料データリポジトリ|:heavy_check_mark: Yes|[test](https://mdr.nims.go.jp/concern/datasets/w37639931)|2020-06-15||
 |研究機関|デジタル台風：地上気象観測原簿アーカイブ|:heavy_check_mark: Yes|[test](http://agora.ex.nii.ac.jp/digital-typhoon/genbo/)|2020-11-16||
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
@@ -97,6 +97,7 @@
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
+|公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
 |JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
 
@@ -110,10 +111,12 @@
 
 <a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
 
-<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。那須町デジタルアーカイブは、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のURLからは閲覧できない。
+<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
 <a id="footnote8">8</a>: 東京大学史料編纂所では、他1件（「[倭寇図巻デジタルアーカイブ](https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
 
 <a id="footnote9">9</a>: 国際日本文化研究センターでは、他2件（「[絵巻物データベース](https://lapis.nichibun.ac.jp/ema/List)」「[高畠華宵大正ロマン館所蔵近代日本大衆雑誌図像データベース](https://iiif.nichibun.ac.jp/TKB/)」）のIIIF対応アーカイブが存在し、いずれも「Open in IIIF Viewer」は動作しない。
+
+<a id="footnote10">10</a>: 東洋文庫では、他に「[Toyo Bunko Manuscript Kanjur（河口慧海将来写本チベット大蔵経データベース）](https://app.toyobunko-lab.jp/s/manuscript_kanjur/page/home)」サイトが公開されており、「Open in IIIF Viewer」が動作する。
