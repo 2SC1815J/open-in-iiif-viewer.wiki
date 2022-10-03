@@ -47,7 +47,7 @@
 |大学|佐賀大学附属図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.dl.saga-u.ac.jp/collection/detail/?id=664)|2021-02-15||
 |大学|東北大学東北アジア研究センター 地域研究デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archives.cneas.tohoku.ac.jp/collection/eapub/4885)|2021-03-31|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|一橋大学機関リポジトリ|:heavy_check_mark: Yes|[test](https://hdl.handle.net/10086/41135)|2021-04?||
-|大学|慶應義塾ミュージアム・コモンズ Keio Object Hub|:heavy_check_mark: Yes|[test](https://objecthub.keio.ac.jp/ja/object/1)|2021-04-14|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|慶應義塾ミュージアム・コモンズ Keio Object Hub|:heavy_check_mark: Yes|[test](https://objecthub.keio.ac.jp/ja/object/1)|2021-04-14|外部不可<sup>[[6]](#footnote6)</sup>, API v3.0/v2.1|
 |大学|同志社大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dgcl.doshisha.ac.jp/digital/collections/MD00000380/)|2021-07-01||
 |大学|早稲田大学文化資源データベース IIIF対応資料データベース(演劇博物館)|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%22149%22,%22id%22:%22149:99%22})|2021-07-07||
 |大学|東京大学地震火山史料連携研究機構 地震史料集テキストデータベース|:heavy_check_mark: Yes|[test](https://materials.utkozisin.org/articles/detail?id=J0600532)|2021-09-30||
@@ -62,8 +62,10 @@
 |大学|駒澤大学 電子貴重書庫|:heavy_check_mark: Yes|[test](http://repo.komazawa-u.ac.jp/opac/repository/collections/)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|早稲田大学文化資源データベース 古典籍総合データベース|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%2219%22,%22id%22:%22190573;1%22})|?||
 |大学|早稲田大学文化資源データベース クリップビュー|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/vm-view.html?arg=%7B%22clipping_id%22:%220a72489277f3ea99363d891eee3462a4%22%7D)|?||
-|大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29||
+|大学|名古屋大学附属図書館 伊藤圭介文庫|:x: No<sup>|[test](https://libdb.nul.nagoya-u.ac.jp/infolib/meta_pub/G0000009itou)|?|InfoLib|
+|大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29|API v3.0|
 |大学|花園大学国際禅学研究所 電子達磨#3|:heavy_check_mark: Yes|[test](http://saku.hanazono.ac.jp/database/shokisen)|2022-09-01|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
@@ -95,13 +97,15 @@
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
 |博物館|神奈川県立金沢文庫 国宝 金沢文庫文書データベース|:heavy_check_mark: Yes|[test](https://kanazawabunko-db.pen-kanagawa.ed.jp/item/375)|2022-04-02||
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
-|企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02||
+|企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
 |公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
+|宗教法人|仁和寺 御室デジタルミュージアムオンライン|N/A|[test](https://ninnaji.jp/news/odm-omuro-digital-museum-online/)|2022-04-01||
 |JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
+|有志|東大和デジタルアーカイブ研究会 東大和デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://higashiyamatoarchive.net/omeka/index.php/collections/show/17)|2022-03-01|API v1.0|
 
 <a id="footnote1">1</a>: 2022年7月10日現在、v0.1.13を使用した場合。
 
@@ -119,6 +123,6 @@
 
 <a id="footnote8">8</a>: 東京大学史料編纂所では、他1件（「[倭寇図巻デジタルアーカイブ](https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/)」）のIIIF対応アーカイブが存在し、「Open in IIIF Viewer」が動作する。
 
-<a id="footnote9">9</a>: 国際日本文化研究センターでは、他2件（「[絵巻物データベース](https://lapis.nichibun.ac.jp/ema/List)」「[高畠華宵大正ロマン館所蔵近代日本大衆雑誌図像データベース](https://iiif.nichibun.ac.jp/TKB/)」）のIIIF対応アーカイブが存在し、いずれも「Open in IIIF Viewer」は動作しない。
+<a id="footnote9">9</a>: 国際日本文化研究センターでは、他3件（「[絵巻物データベース](https://lapis.nichibun.ac.jp/ema/)」「[高畠華宵大正ロマン館所蔵近代日本大衆雑誌図像データベース](https://iiif.nichibun.ac.jp/TKB/)」「[風俗図会データベース](https://shinku.nichibun.ac.jp/esoshi/)」）のIIIF対応アーカイブが存在し、いずれも「Open in IIIF Viewer」は動作しない。
 
 <a id="footnote10">10</a>: 東洋文庫では、他に「[Toyo Bunko Manuscript Kanjur（河口慧海将来写本チベット大蔵経データベース）](https://app.toyobunko-lab.jp/s/manuscript_kanjur/page/home)」サイトが公開されており、「Open in IIIF Viewer」が動作する。
