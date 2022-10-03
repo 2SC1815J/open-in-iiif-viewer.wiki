@@ -56,6 +56,7 @@
 |大学|明治学院歴史資料館デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1372055100/1372055100200020/mp02008790/)|2022-01-24|ADEAC|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|東京藝術大学音楽学部大学史史料室 作曲委託関係書類|:x: No|[test](https://archives.geidai.ac.jp/contents/re-composition/)|2022-05-29?|API v3.0|
 |大学|跡見学園女子大学図書館 百人一首コレクション|:heavy_check_mark: Yes|[test](http://atdailib2.atomi.ac.jp/repo/repository/hyakunin/0000000002/)|?||
 |大学|白百合女子大学図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://opac.shirayuri.ac.jp/lib/resources/dspace/41776/)|?||
 |大学|青山学院資料センター 明治期キリスト教関係図書|:heavy_check_mark: Yes|[test](https://www.agulin.aoyama.ac.jp/repo/repository/collections/13401//)|?||
@@ -89,7 +90,7 @@
 |公立図書館|奈良県立図書情報館 まほろばデジタルライブラリー|:heavy_check_mark: Yes|[test](https://meta01.library.pref.nara.jp/opac/repository/repo/138061/)|?||
 |公立図書館|徳島県立図書館デジタルライブラリ 所蔵絵図・地図|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|ADEAC|
 |公立図書館|石川県立図書館 SHOSHO ISHIKAWA|:x: No|[test](https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/B002427475)|2022-07-16|AMLAD|
-|公立図書館・公文書館・博物館等|とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
+|公立図書館・公文書館・博物館等|鳥取県 とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
 |公立図書館・資料館・博物館等|船橋市 船橋市デジタルミュージアム |:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220415100/1220415100100040/mp000750)|2022-01-31?|ADEAC|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
@@ -97,6 +98,7 @@
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
 |博物館|神奈川県立金沢文庫 国宝 金沢文庫文書データベース|:heavy_check_mark: Yes|[test](https://kanazawabunko-db.pen-kanagawa.ed.jp/item/375)|2022-04-02||
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
+|公立文化施設|市川市 いちかわデジタルミュージアム|:heavy_minus_sign: No<sup>[[11]](#footnote11)</sup>|[test](https://ichikawa-digitalmuseum.com/works/shanti-shawl/)|2022-03-11|外部不可<sup>[[6]](#footnote6)</sup>|
 |企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
 |公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
@@ -126,3 +128,5 @@
 <a id="footnote9">9</a>: 国際日本文化研究センターでは、他3件（「[絵巻物データベース](https://lapis.nichibun.ac.jp/ema/)」「[高畠華宵大正ロマン館所蔵近代日本大衆雑誌図像データベース](https://iiif.nichibun.ac.jp/TKB/)」「[風俗図会データベース](https://shinku.nichibun.ac.jp/esoshi/)」）のIIIF対応アーカイブが存在し、いずれも「Open in IIIF Viewer」は動作しない。
 
 <a id="footnote10">10</a>: 東洋文庫では、他に「[Toyo Bunko Manuscript Kanjur（河口慧海将来写本チベット大蔵経データベース）](https://app.toyobunko-lab.jp/s/manuscript_kanjur/page/home)」サイトが公開されており、「Open in IIIF Viewer」が動作する。
+
+<a id="footnote11">11</a>: 内部的にはIIIFビューワ「Mirador」が利用されているが、IIIF Manifestは利用者に露出していない。
