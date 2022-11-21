@@ -67,6 +67,7 @@
 |大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29|API v3.0|
 |大学|花園大学国際禅学研究所 電子達磨#3|:heavy_check_mark: Yes|[test](http://saku.hanazono.ac.jp/database/shokisen)|2022-09-01|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0|
+|大学|大分大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[12]](#footnote12)</sup>|[test](https://www.lib.oita-u.ac.jp/rarebook_collection/iiif_sentetsu.html)|2022-10-17||
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
@@ -130,3 +131,5 @@
 <a id="footnote10">10</a>: 東洋文庫では、他に「[Toyo Bunko Manuscript Kanjur（河口慧海将来写本チベット大蔵経データベース）](https://app.toyobunko-lab.jp/s/manuscript_kanjur/page/home)」サイトが公開されており、「Open in IIIF Viewer」が動作する。
 
 <a id="footnote11">11</a>: 内部的にはIIIFビューワ「Mirador」が利用されているが、IIIF Manifestは利用者に露出していない。
+
+<a id="footnote12">12</a>: IIIFビューワ「Mirador」を用いて複数資料を同時に閲覧している場合は正しく動作しない。
