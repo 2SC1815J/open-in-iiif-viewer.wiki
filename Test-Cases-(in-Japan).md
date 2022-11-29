@@ -76,32 +76,33 @@
 |公立図書館|沖縄県立図書館 貴重資料デジタル書庫|:heavy_check_mark: Yes|[test](https://www.library.pref.okinawa.jp/item/index-1108338170_1003884457.html)|2018?|外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|佐賀県立図書館データベース|:heavy_check_mark: Yes|[test](https://www.sagalibdb.jp/iiifviewer/?uid=02000027)|2019-03-25||
 |公立図書館|広島市立中央図書館 広島市立図書館貴重資料アーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3410015100/3410015100200020/mp21000290)|2020-02-01|ADEAC|
-|公立図書館|千葉市 千葉市地域情報デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1210015200/1210015200100010/mp000010)|2021-03-01|ADEAC|
-|公立図書館|福岡県立図書館デジタルライブラリ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4000115100/4000115100100010/mp010010)|2021-03-29|ADEAC|
-|公立図書館|郡山市立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720315100/0720315100200010/mp0204000200)|2021-12-02|ADEAC|
-|公立図書館|台東区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1310615100/1310615100100010/mp000380)|2022-01-10|ADEAC|
-|公立図書館|会津若松市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720215100/0720215100100010/mp010010)|2022-02-15|ADEAC|
-|公立図書館|青森県立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.plib.pref.aomori.lg.jp/archives/detail?cls=collect_01&pkey=10203134020)|2022-02-22||
+|公立図書館|福岡県立図書館 デジタルライブラリ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4000115100/4000115100100010/mp010010)|2021-03-29|ADEAC|
+|公立図書館|郡山市立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720315100/0720315100200010/mp0204000200)|2021-12-02|ADEAC|
+|公立図書館|台東区立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1310615100/1310615100100010/mp000380)|2022-01-10|ADEAC|
+|公立図書館|青森県立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.plib.pref.aomori.lg.jp/archives/detail?cls=collect_01&pkey=10203134020)|2022-02-22||
 |公立図書館|那須町立図書館 那須町デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0940715100/0940715100200020/mp200150/)|2022-03-25|ADEAC, 外部不可<sup>[[6]](#footnote6)</sup>|
-|公立図書館|銚子市 銚子市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220205150/1220205150200010/mp010534/)|2022-04-01|ADEAC|
-|公立図書館|町田市 町田デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1320905100/1320905100200020/mp100050)|2022-04-01|ADEAC|
 |公立図書館|北海道立図書館 北方資料デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www3.library.pref.hokkaido.jp/digitallibrary/da/detail?libno=11&data_id=100-5088-1)|?||
 |公立図書館|栃木県立図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://kensaku.lib.pref.tochigi.lg.jp/item/index-1102372896.html)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|埼玉県立図書館デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www.lib.pref.saitama.jp/item/index-1116932888.html)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|奈良県立図書情報館 まほろばデジタルライブラリー|:heavy_check_mark: Yes|[test](https://meta01.library.pref.nara.jp/opac/repository/repo/138061/)|?||
-|公立図書館|徳島県立図書館デジタルライブラリ 所蔵絵図・地図|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|ADEAC|
 |公立図書館|石川県立図書館 SHOSHO ISHIKAWA|:x: No|[test](https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/B002427475)|2022-07-16|AMLAD|
+|公立図書館・公文書館・博物館等|徳島県文化の森総合公園 とくしまデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|ADEAC|
 |公立図書館・公文書館・博物館等|鳥取県 とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
-|公立図書館・資料館・博物館等|船橋市 船橋市デジタルミュージアム |:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220415100/1220415100100040/mp000750)|2022-01-31?|ADEAC|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
 |資料館|飯塚市歴史資料館 飯塚市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4020505100/4020505100400010/mp2000010)|?|ADEAC|
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
 |博物館|神奈川県立金沢文庫 国宝 金沢文庫文書データベース|:heavy_check_mark: Yes|[test](https://kanazawabunko-db.pen-kanagawa.ed.jp/item/375)|2022-04-02||
+|地方公共団体|千葉市 千葉市地域情報デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1210015200/1210015200100010/mp000010)|2021-03-01|ADEAC|
+|地方公共団体|船橋市 船橋市デジタルミュージアム |:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220415100/1220415100100040/mp000750)|2022-01-31?|ADEAC|
+|地方公共団体|会津若松市 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720215100/0720215100100010/mp010010)|2022-02-15|ADEAC|
+|地方公共団体|市川市 いちかわデジタルミュージアム|:heavy_minus_sign: No<sup>[[11]](#footnote11)</sup>|[test](https://ichikawa-digitalmuseum.com/works/shanti-shawl/)|2022-03-11|外部不可<sup>[[6]](#footnote6)</sup>|
+|地方公共団体|銚子市 銚子市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220205150/1220205150200010/mp010534/)|2022-04-01|ADEAC|
+|地方公共団体|町田市 町田デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1320905100/1320905100200020/mp100050)|2022-04-01|ADEAC|
+|地方公共団体|富田林市 文化財デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/tondabayashi-city/viewer/cp000001/tondabayashishi_01/4)|2022-11-28|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
-|公立文化施設|市川市 いちかわデジタルミュージアム|:heavy_minus_sign: No<sup>[[11]](#footnote11)</sup>|[test](https://ichikawa-digitalmuseum.com/works/shanti-shawl/)|2022-03-11|外部不可<sup>[[6]](#footnote6)</sup>|
-|企業文化施設|秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
-|公益財団法人|たましん地域文化財団デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
+|企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
+|公益財団法人|たましん地域文化財団 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
 |公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
