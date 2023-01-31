@@ -68,6 +68,7 @@
 |大学|花園大学国際禅学研究所 電子達磨#3|:heavy_check_mark: Yes|[test](http://saku.hanazono.ac.jp/database/shokisen)|2022-09-01|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0|
 |大学|大分大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[12]](#footnote12)</sup>|[test](https://www.lib.oita-u.ac.jp/rarebook_collection/iiif_sentetsu.html)|2022-10-17||
+|大学|鶴見大学図書館所蔵仏書・禅籍デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ribc-archives.tsurumi-u.ac.jp/document/0340327)|2023-01-31||
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
