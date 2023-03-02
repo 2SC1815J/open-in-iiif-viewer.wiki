@@ -15,7 +15,7 @@
 |研究機関|国デコ Image Wall|N/A|[test](http://lab.ndl.go.jp/dhii/kunidecoview/)|2016-08-08?||
 |研究機関|人文学オープンデータ共同利用センター 日本古典籍データセット|:heavy_check_mark: Yes|[test](http://codh.rois.ac.jp/pmjt/book/200014778/)|2016-11-10||
 |研究機関|国立国語研究所 日本語史研究資料|:heavy_check_mark: Yes|[test](https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=wajisyoransyo)|2016-12-28||
-|研究機関|国文学研究資料館 新日本古典籍総合データベース|:heavy_check_mark: Yes|[test](https://kotenseki.nijl.ac.jp/biblio/200010512/viewer/1)|2017-04-27||
+|研究機関|~~国文学研究資料館 新日本古典籍総合データベース~~<sup>[[13]](#footnote13)</sup>|:heavy_check_mark: Yes|[test](https://kotenseki.nijl.ac.jp/biblio/200010512/viewer/1)|2017-04-27||
 |研究機関|国立情報学研究所 『東洋文庫所蔵』貴重書デジタルアーカイブ |:heavy_check_mark: Yes|[test](http://dsr.nii.ac.jp/toyobunko/VIII-5-B2-7/V-1/)|2017-07-27||
 |研究機関|万暦版大蔵経（嘉興蔵）デジタル版|:x: No|[test](https://dzkimgs.l.u-tokyo.ac.jp/utlib_kakouzou/001_1/0005)|2017-08-30||
 |研究機関|SAT大蔵経テキストデータベース2018|:heavy_minus_sign: No<sup>[[4]](#footnote4)</sup>|[test](https://21dzk.l.u-tokyo.ac.jp/SAT2018/master30.php)|2018-03-30||
@@ -27,6 +27,7 @@
 |研究機関|国立歴史民俗博物館 khirin-a|:heavy_check_mark: Yes|[test](https://khirin-a.rekihaku.ac.jp/index.php/kansekikyoten/h-222)|2020-04-16|~~一部は外部不可~~<sup>[[6]](#footnote6)</sup>|
 |研究機関|物質・材料研究機構 材料データリポジトリ|:heavy_check_mark: Yes|[test](https://mdr.nims.go.jp/concern/datasets/w37639931)|2020-06-15||
 |研究機関|デジタル台風：地上気象観測原簿アーカイブ|:heavy_check_mark: Yes|[test](http://agora.ex.nii.ac.jp/digital-typhoon/genbo/)|2020-11-16||
+|研究機関|国文学研究資料館 国書データベース<sup>[[13]](#footnote13)</sup>|:heavy_check_mark: Yes|[test](https://kokusho.nijl.ac.jp/biblio/200010512/)|2023-03-01||
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
 |大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07||
 |大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23||
@@ -136,3 +137,5 @@
 <a id="footnote11">11</a>: 内部的にはIIIFビューワ「Mirador」が利用されているが、IIIF Manifestは利用者に露出していない。
 
 <a id="footnote12">12</a>: IIIFビューワ「Mirador」を用いて複数資料を同時に閲覧している場合は正しく動作しない。
+
+<a id="footnote13">13</a>: 国文学研究資料館「新日本古典籍総合データベース」は2023年2月28日に稼働を停止し、2023年3月1日より「国書データベース」に移行。
