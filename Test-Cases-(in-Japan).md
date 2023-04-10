@@ -58,6 +58,7 @@
 |大学|明治学院歴史資料館デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1372055100/1372055100200020/mp02008790/)|2022-01-24|ADEAC|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|山形大学附属博物館制作 三浦新七関連絵葉書アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/miura/postcards/postcard-001-001-00001/)|2022-05-12?||
 |大学|東京藝術大学音楽学部大学史史料室 作曲委託関係書類|:x: No|[test](https://archives.geidai.ac.jp/contents/re-composition/)|2022-05-29?|API v3.0|
 |大学|跡見学園女子大学図書館 百人一首コレクション|:heavy_check_mark: Yes|[test](http://atdailib2.atomi.ac.jp/repo/repository/hyakunin/0000000002/)|?||
 |大学|白百合女子大学図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://opac.shirayuri.ac.jp/lib/resources/dspace/41776/)|?||
@@ -73,6 +74,7 @@
 |大学|鶴見大学図書館蔵仏書・禅籍デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ribc-archives.tsurumi-u.ac.jp/document/0340327)|2023-01-31||
 |大学|龍谷大学図書館 貴重資料画像データベース|:heavy_check_mark: Yes|[test](https://da.library.ryukoku.ac.jp/page/220645)|2023-03-01||
 |大学|山口大学図書館 貴重資料デジタルコレクション|:heavy_check_mark: Yes|[test](https://knowledge.lib.yamaguchi-u.ac.jp/rb/1149/images)|2023-03-11?||
+|大学|山形大学附属博物館制作 山形アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/yamagata-archive/maps/001-002-00001/)|2023-04-06||
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
