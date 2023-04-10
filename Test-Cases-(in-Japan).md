@@ -28,6 +28,7 @@
 |研究機関|物質・材料研究機構 材料データリポジトリ|:heavy_check_mark: Yes|[test](https://mdr.nims.go.jp/concern/datasets/w37639931)|2020-06-15||
 |研究機関|デジタル台風：地上気象観測原簿アーカイブ|:heavy_check_mark: Yes|[test](http://agora.ex.nii.ac.jp/digital-typhoon/genbo/)|2020-11-16||
 |研究機関|国文学研究資料館 国書データベース<sup>[[13]](#footnote13)</sup>|:heavy_check_mark: Yes|[test](https://kokusho.nijl.ac.jp/biblio/200010512/)|2023-03-01||
+|研究機関|文化庁・国立情報学研究所 文化遺産オンライン<sup>[[11]](#footnote11)</sup>|:heavy_minus_sign: No|[test](https://bunka.nii.ac.jp/heritages/heritageorg/550331)|2023-04?||
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
 |大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07||
 |大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23||
