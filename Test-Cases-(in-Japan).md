@@ -94,6 +94,7 @@
 |公立図書館|埼玉県立図書館デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www.lib.pref.saitama.jp/item/index-1116932888.html)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|奈良県立図書情報館 まほろばデジタルライブラリー|:heavy_check_mark: Yes|[test](https://meta01.library.pref.nara.jp/opac/repository/repo/138061/)|?||
 |公立図書館|石川県立図書館 SHOSHO ISHIKAWA|:x: No|[test](https://www.library.pref.ishikawa.lg.jp/shosho/detail/orgn/B002427475)|2022-07-16|AMLAD|
+|公立図書館|滋賀県立図書館 近江デジタル歴史街道|:heavy_check_mark: Yes|[test](https://da.shiga-pref-library.jp/item/detail/?id=1001871)|2023-01-05||
 |公立図書館・公文書館・博物館等|徳島県文化の森総合公園 とくしまデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|ADEAC|
 |公立図書館・公文書館・博物館等|鳥取県 とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
@@ -114,6 +115,7 @@
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
 |公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
+|特定非営利活動法人|NPO法人ダンスアーカイヴ構想 大野一雄・大野慶人デジタルアーカイヴ|:x: No|[test](https://dance-archive.net/jp/archive/data/pt1.html)|2023-04-01||
 |宗教法人|仁和寺 御室デジタルミュージアムオンライン|N/A|[test](https://ninnaji.jp/news/odm-omuro-digital-museum-online/)|2022-04-01||
 |JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
