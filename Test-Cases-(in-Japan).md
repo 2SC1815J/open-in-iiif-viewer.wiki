@@ -113,6 +113,7 @@
 |地方公共団体|銚子市 銚子市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220205150/1220205150200010/mp010534/)|2022-04-01|ADEAC|
 |地方公共団体|町田市 町田デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1320905100/1320905100200020/mp100050)|2022-04-01|ADEAC|
 |地方公共団体|富田林市 文化財デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/tondabayashi-city/viewer/cp000001/tondabayashishi_01/4)|2022-11-28|ADEAC|
+|地方公共団体|栃木県 とちぎデジタルミュージアム|:heavy_check_mark: Yes|[test](https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3a&pkey=1114001)|2023-03-28|外部不可<sup>[[6]](#footnote6)</sup>|
 |地方公共団体|品川区 しながわデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/shinagawa-city/catalog/mp000010)|2023-03-31|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
