@@ -101,6 +101,7 @@
 |公立図書館・公文書館・博物館等|徳島県文化の森総合公園 とくしまデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3600115100/3600115100200010/mp000020/)|?|ADEAC|
 |公立図書館・公文書館・博物館等|鳥取県 とっとりデジタルコレクション|:heavy_check_mark: Yes|[test](https://digital-collection.pref.tottori.lg.jp/search/detail?cls=lib_c105&pkey=0000008)|2021-03-01||
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
+|公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|外部不可<sup>[[6]](#footnote6)</sup>|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
 |資料館|飯塚市歴史資料館 飯塚市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4020505100/4020505100400010/mp2000010)|?|ADEAC|
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
