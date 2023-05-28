@@ -115,6 +115,7 @@
 |地方公共団体|富田林市 文化財デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/tondabayashi-city/viewer/cp000001/tondabayashishi_01/4)|2022-11-28|ADEAC|
 |地方公共団体|栃木県 とちぎデジタルミュージアム|:heavy_check_mark: Yes|[test](https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3a&pkey=1114001)|2023-03-28|Musetheque, 外部不可<sup>[[6]](#footnote6)</sup>|
 |地方公共団体|品川区 しながわデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/shinagawa-city/catalog/mp000010)|2023-03-31|ADEAC|
+|地方公共団体|上ノ国町 かみのくにまるっこまんま!!デジタルミュージアム|:heavy_check_mark: Yes|[test](https://adeac.jp/kaminokuni-town/iiif/mp000080/vw000080/uv)|2023-04-18|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
 |公益財団法人|たましん地域文化財団 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
@@ -123,9 +124,11 @@
 |公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
 |特定非営利活動法人|NPO法人ダンスアーカイヴ構想 大野一雄・大野慶人デジタルアーカイヴ|:x: No|[test](https://dance-archive.net/jp/archive/data/pt1.html)|2023-04-01||
 |宗教法人|仁和寺 御室デジタルミュージアムオンライン|N/A|[test](https://ninnaji.jp/news/odm-omuro-digital-museum-online/)|2022-04-01||
+|宗教法人|立正佼成会デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.kosei-kai.or.jp/record/2022-1001-100001-001-001-CIE-11049)|2023-05-11|外部不可<sup>[[6]](#footnote6)</sup>|
 |JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
 |有志|東大和デジタルアーカイブ研究会 東大和デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://higashiyamatoarchive.net/omeka/index.php/collections/show/17)|2022-03-01|API v1.0|
+|有志|AMANE Archives|:heavy_check_mark: Yes|[test](https://ourarchives.amane-project.jp/329-001)|2023-05-15?||
 
 <a id="footnote1">1</a>: 2022年7月10日現在、v0.1.13を使用した場合。
 
