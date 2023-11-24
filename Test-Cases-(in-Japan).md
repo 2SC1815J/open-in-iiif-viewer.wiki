@@ -126,6 +126,7 @@
 |特定非営利活動法人|NPO法人ダンスアーカイヴ構想 大野一雄・大野慶人デジタルアーカイヴ|:x: No|[test](https://dance-archive.net/jp/archive/data/pt1.html)|2023-04-01||
 |宗教法人|仁和寺 御室デジタルミュージアムオンライン|N/A|[test](https://ninnaji.jp/news/odm-omuro-digital-museum-online/)|2022-04-01||
 |宗教法人|立正佼成会デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.kosei-kai.or.jp/record/2022-1001-100001-001-001-CIE-11049)|2023-05-11|外部不可<sup>[[6]](#footnote6)</sup>|
+|宗教法人|浄土宗大本山増上寺所蔵三大蔵|:x: No|[test](http://jodoshuzensho.jp/zojoji/koryo/viewer/001/001/0001/001_001_0001.html)|2023-11-20|外部不可<sup>[[6]](#footnote6)</sup>|
 |JSPS科研費18K00525|『ヒエラティック古書体学』データベース|:heavy_check_mark: Yes|[test](https://moeller.jinsha.tsukuba.ac.jp/ja/item/201001)|2019-12-11||
 |有志|Cultural Japan|:heavy_check_mark: Yes / :x: No<sup>[[7]](#footnote7)</sup>|[test](https://cultural.jp/item/stanfordsw-2842816) / [test](https://cultural.jp/item/cobas-108330)|2020-08-01||
 |有志|東大和デジタルアーカイブ研究会 東大和デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://higashiyamatoarchive.net/omeka/index.php/collections/show/17)|2022-03-01|API v1.0|
