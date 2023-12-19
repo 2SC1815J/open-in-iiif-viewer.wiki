@@ -1,4 +1,4 @@
-日本国内におけるIIIF対応サイトについて、ブラウザ拡張機能「[Open in IIIF Viewer](https://github.com/2SC1815J/open-in-iiif-viewer/)」の動作可否を挙げる。
+日本国内におけるIIIF対応サイトについて、ブラウザ拡張機能「[Open in IIIF Viewer](https://github.com/2SC1815J/open-in-iiif-viewer/)」の動作可否を挙げる（[ミラー](https://gist.github.com/2SC1815J/fdfccc0b163b64a44d985c0d9794e5b8)）。
 
 参考のため、リストは機関種別ごとに公開日（試験公開日を含む）順にしている。
 
@@ -77,6 +77,7 @@
 |大学|山口大学図書館 貴重資料デジタルコレクション|:heavy_check_mark: Yes|[test](https://knowledge.lib.yamaguchi-u.ac.jp/rb/1149/images)|2023-03-11?||
 |大学|茨城大学図書館 茨城大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://digitalcollection.lib.ibaraki.ac.jp/nariaki-shokan/001001000001/)|2023-04-05||
 |大学|山形大学附属博物館制作 山形アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/yamagata-archive/maps/001-002-00001/)|2023-04-06||
+|大学|野上記念法政大学能楽研究所 能楽資料総合デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://nohken-digitalarchives.hosei.ac.jp/documents/17/viewer)|2023-12-12||
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
