@@ -102,7 +102,7 @@
 |公立図書館|浜松市立中央図書館 浜松市文化遺産デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/hamamatsu-city/catalog/mp000180-200010)|2023-03-31?|ADEAC|
 |公立図書館|那珂川市図書館 那珂川市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/nakagawa-archive/catalog/mp000001)|2023-03-31|ADEAC|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
-|公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|Musetheque, 外部不可<sup>[[6]](#footnote6)</sup>|
+|公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
 |資料館|飯塚市歴史資料館 飯塚市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4020505100/4020505100400010/mp2000010)|?|ADEAC|
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
@@ -144,7 +144,7 @@
 
 <a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
 
-<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。東京学芸大学教育コンテンツアーカイブ、那須町デジタルアーカイブ、とちぎデジタルミュージアムのCORSヘッダ不足は解消された模様（2024年1月10日現在）。
+<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。東京学芸大学教育コンテンツアーカイブ、那須町デジタルアーカイブ、富山県公文書館デジタルアーカイブ、とちぎデジタルミュージアムのCORSヘッダ不足は解消された模様（2024年1月10日現在）。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
