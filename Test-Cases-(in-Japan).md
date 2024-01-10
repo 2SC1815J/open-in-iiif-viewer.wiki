@@ -58,7 +58,7 @@
 |大学|東京大学史料編纂所 正保琉球国絵図デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[8]](#footnote8)</sup>|[test](https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu/item/10001)|2021-12-06||
 |大学|明治学院歴史資料館デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1372055100/1372055100200020/mp02008790/)|2022-01-24|ADEAC|
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
-|大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |大学|山形大学附属博物館制作 三浦新七関連絵葉書アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/miura/postcards/postcard-001-001-00001/)|2022-05-12||
 |大学|東京藝術大学音楽学部大学史史料室 作曲委託関係書類|:x: No|[test](https://archives.geidai.ac.jp/contents/re-composition/)|2022-05-29?|API v3.0|
 |大学|跡見学園女子大学図書館 百人一首コレクション|:heavy_check_mark: Yes|[test](http://atdailib2.atomi.ac.jp/repo/repository/hyakunin/0000000002/)|?||
@@ -91,7 +91,7 @@
 |公立図書館|郡山市立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0720315100/0720315100200010/mp0204000200)|2021-12-02|ADEAC|
 |公立図書館|台東区立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1310615100/1310615100100010/mp000380)|2022-01-10|ADEAC|
 |公立図書館|青森県立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.plib.pref.aomori.lg.jp/archives/detail?cls=collect_01&pkey=10203134020)|2022-02-22|Musetheque|
-|公立図書館|那須町立図書館 那須町デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0940715100/0940715100200020/mp200150/)|2022-03-25|ADEAC, 外部不可<sup>[[6]](#footnote6)</sup>|
+|公立図書館|那須町立図書館 那須町デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/0940715100/0940715100200020/mp200150/)|2022-03-25|ADEAC, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |公立図書館|北海道立図書館 北方資料デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www3.library.pref.hokkaido.jp/digitallibrary/da/detail?libno=11&data_id=100-5088-1)|?||
 |公立図書館|栃木県立図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://kensaku.lib.pref.tochigi.lg.jp/item/index-1102372896.html)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |公立図書館|埼玉県立図書館デジタルライブラリー|:heavy_check_mark: Yes|[test](https://www.lib.pref.saitama.jp/item/index-1116932888.html)|?|外部不可<sup>[[6]](#footnote6)</sup>|
@@ -116,7 +116,7 @@
 |地方公共団体|銚子市 銚子市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1220205150/1220205150200010/mp010534/)|2022-04-01|ADEAC|
 |地方公共団体|町田市 町田デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1320905100/1320905100200020/mp100050)|2022-04-01|ADEAC|
 |地方公共団体|富田林市 文化財デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/tondabayashi-city/viewer/cp000001/tondabayashishi_01/4)|2022-11-28|ADEAC|
-|地方公共団体|栃木県 とちぎデジタルミュージアム|:heavy_check_mark: Yes|[test](https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3a&pkey=1114001)|2023-03-28|Musetheque, 外部不可<sup>[[6]](#footnote6)</sup>|
+|地方公共団体|栃木県 とちぎデジタルミュージアム|:heavy_check_mark: Yes|[test](https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3a&pkey=1114001)|2023-03-28|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |地方公共団体|品川区 しながわデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/shinagawa-city/catalog/mp000010)|2023-03-31|ADEAC|
 |地方公共団体|上ノ国町 かみのくにまるっこまんま!!デジタルミュージアム|:heavy_check_mark: Yes|[test](https://adeac.jp/kaminokuni-town/iiif/mp000080/vw000080/uv)|2023-04-18|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
@@ -144,7 +144,7 @@
 
 <a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
 
-<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。
+<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。東京学芸大学教育コンテンツアーカイブ、那須町デジタルアーカイブ、とちぎデジタルミュージアムのCORSヘッダ不足は解消された模様（2024年1月10日現在）。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
