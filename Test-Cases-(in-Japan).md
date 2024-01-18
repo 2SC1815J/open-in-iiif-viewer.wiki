@@ -101,6 +101,7 @@
 |公立図書館|河内長野市立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/kawachinagano-city/catalog/c00001579)|2023-03-01|ADEAC|
 |公立図書館|浜松市立中央図書館 浜松市文化遺産デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/hamamatsu-city/catalog/mp000180-200010)|2023-03-31?|ADEAC|
 |公立図書館|那珂川市図書館 那珂川市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/nakagawa-archive/catalog/mp000001)|2023-03-31|ADEAC|
+|公立図書館|大阪府立図書館 おおさかeコレクション|:heavy_check_mark: Yes|[test](https://da.library.pref.osaka.jp/content/detail/02-0000049)|2024-01-12|API v3.0|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
