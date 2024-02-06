@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|
 |国立図書館|国立国会図書館デジタルコレクション|:heavy_check_mark: Yes|[test](https://dl.ndl.go.jp/info:ndljp/pid/1287963)|2018-05-15||
 |国立図書館|ジャパンサーチ|:heavy_check_mark: Yes|[test](https://jpsearch.go.jp/item/dignl-2585098)|2019-02-27||
+|国立図書館|農林水産省図書館 電子化図書一覧公開システム|:x: No|[test](https://www.library-archive.maff.go.jp/index/200216463_0001)|2023-03-01||
 |国立公文書館|国立公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.digital.archives.go.jp/DAS/pickup/view/detail/detailArchives/0101000000/0000000003/00)|2021-03-22||
 |博物館|国立科学博物館 科博IIIFデータセット|:x: No<sup>[[7]](#footnote7)</sup>|[test](https://iiif.kahaku.go.jp/list/show/?manifest=4b787726-6cbb-419d-bb2e-cf10bb321f26#viewer)|2021-03-30||
 |博物館|国立科学博物館 矢田部良吉デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[2]](#footnote2)</sup>|[test](https://dex.kahaku.go.jp/yatabe/archives/nmns_na2015-08-24-211)|2021-03-30||
