@@ -121,6 +121,8 @@
 |地方公共団体|栃木県 とちぎデジタルミュージアム|:heavy_check_mark: Yes|[test](https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detail?cls=collect3a&pkey=1114001)|2023-03-28|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |地方公共団体|品川区 しながわデジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/shinagawa-city/catalog/mp000010)|2023-03-31|ADEAC|
 |地方公共団体|上ノ国町 かみのくにまるっこまんま!!デジタルミュージアム|:heavy_check_mark: Yes|[test](https://adeac.jp/kaminokuni-town/iiif/mp000080/vw000080/uv)|2023-04-18|ADEAC|
+|地方公共団体|越谷市 越谷市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/koshigaya-city-digital-archives/catalog/mp000010-100010)|2023-08-01?|ADEAC|
+|地方公共団体|新発田市 新発田市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/histlib-shibata/iiif/ct00000001/dg00000001/uv)|2024-02-01|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
 |企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
 |公益財団法人|たましん地域文化財団 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
