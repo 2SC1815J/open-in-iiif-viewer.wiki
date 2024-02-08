@@ -37,7 +37,7 @@
 |大学|島根大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.shimane-u.ac.jp/content/ja/2294)|2018-01-30||
 |大学|高野山大学 高野山アーカイブ|:x: No|[test](https://archives.koyasan-u.ac.jp/view/resource/210003?keyword=)|2018-03-15|AMLAD|
 |大学|九州大学附属図書館 九大コレクション|:heavy_check_mark: Yes|[test](https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD820&bibid=411740)|2018-04-16||
-|大学|佐賀大学附属図書館 小城藩日記データベース|:heavy_check_mark: Yes|[test](https://crch.dl.saga-u.ac.jp/nikki/viewer.php?id=35439)|2018-04-23|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|佐賀大学附属図書館 小城藩日記データベース|:heavy_check_mark: Yes|[test](https://crch.dl.saga-u.ac.jp/nikki/viewer.php?id=35439)|2018-04-23|~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |大学|近畿大学貴重資料デジタルアーカイブ|:x: No|[test](https://kda.clib.kindai.ac.jp/rarematerials/view/rarematerials/10390367)|2018-05-07|AMLAD|
 |大学|千葉大学学術リソースコレクション|:heavy_check_mark: Yes|[test](https://alc.chiba-u.jp/c-arc/koisho.shtml)|2018-09-10||
 |大学|関西大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://www.iiif.ku-orcas.kansai-u.ac.jp/books/002720906#?page=1)|2019-03-27||
@@ -149,7 +149,7 @@
 
 <a id="footnote5">5</a>: 前身の「[NIPR Image Archive](https://web.archive.org/web/20210701004648/https://image.nipr.ac.jp/s/nipr/page/home)」は「[2018.9 構築中](https://nipr.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15161&item_no=1&attribute_id=16&file_no=1)」。
 
-<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。東京学芸大学教育コンテンツアーカイブ、那須町デジタルアーカイブ、富山県公文書館デジタルアーカイブ、とちぎデジタルミュージアムのCORSヘッダ不足は解消された模様（2024年1月10日現在）。
+<a id="footnote6">6</a>: 提供サーバによってCORSヘッダが設定されていないため、外部サイトのIIIFビューワからは閲覧できない。「那須町デジタルアーカイブ」は、IIIF Manifest URLを変更したようで、変更を通知する応答にCORSヘッダが設定されていないため、変更前のManifest URLからは閲覧できない（Manifestに記載された@idが変更前のURLとなっており、Miradorで表示されるIIIF Manifestリンクからは閲覧できない）。国立歴史民俗博物館「khirin-a」のCORSヘッダ不足は解消された模様（2022年8月11日現在）。東京学芸大学教育コンテンツアーカイブ、那須町デジタルアーカイブ、富山県公文書館デジタルアーカイブ、とちぎデジタルミュージアムのCORSヘッダ不足は解消された模様（2024年1月10日現在）。<a href="https://twitter.com/summarcat/status/1755573051947683972">2024年2月8日</a>、佐賀大学附属図書館 小城藩日記データベースのCORSヘッダ不足は解消された。
 
 <a id="footnote7">7</a>: 誤ったIIIF Manifest URLを検出する。
 
