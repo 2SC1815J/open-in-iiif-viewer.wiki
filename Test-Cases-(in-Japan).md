@@ -108,6 +108,7 @@
 |公立図書館|横浜市立図書館 デジタルアーカイブ都市横浜の記憶|:heavy_check_mark: Yes|[test](https://archive.lib.city.yokohama.lg.jp/museweb/detail?cls=collect_01&pkey=00012001)|2024-01?|Musetheque, 外部不可<sup>[[6]](#footnote6)</sup>|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
+|公文書館|広島市公文書館デジタルアーカイブ・システム|:heavy_check_mark: Yes|[test](https://www.archives-hiroshima.city.anege.jp/s/hc/item/image?itemId=229850)|2024-04-08|ANEGE|
 |資料館|郡上市歴史資料館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2121935100/2121935100100010/mp100010000010)|?|ADEAC|
 |資料館|飯塚市歴史資料館 飯塚市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/4020505100/4020505100400010/mp2000010)|?|ADEAC|
 |博物館|津山郷土博物館 江戸一目図・津山藩江戸日記等|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/3320315200/3320315200100010/mp000010)|?|ADEAC|
