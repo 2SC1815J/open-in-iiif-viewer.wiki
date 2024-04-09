@@ -82,6 +82,7 @@
 |大学|野上記念法政大学能楽研究所 能楽資料総合デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://nohken-digitalarchives.hosei.ac.jp/documents/17/viewer)|2023-12-12||
 |大学|法政大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.library.hosei.ac.jp/db/default/detail/253)|2023-12-25|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|筑波大学附属図書館 筑波大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dc.tulips.tsukuba.ac.jp/s/pub_ja/document/rb_15406010069)|2024-03-01|外部不可<sup>[[6]](#footnote6)</sup>|
+|大学|東北大学総合知デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816/)|2024-04-04|API v3.0|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
