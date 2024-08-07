@@ -32,6 +32,7 @@
 |研究機関|国立国語研究所デジタルアーカイブNinDA|:heavy_check_mark: Yes|[test](https://ninda.ninjal.ac.jp/item/3)|2023-03-30||
 |研究機関|文化庁・国立情報学研究所 文化遺産オンライン<sup>[[11]](#footnote11)</sup>|:heavy_minus_sign: No|[test](https://bunka.nii.ac.jp/heritages/heritageorg/550331)|2023-04?||
 |研究機関|国際日本文化研究センター 日文研デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.nichibun.ac.jp/item/003203791)|2024-03-13||
+|行政機関|原子力規制委員会アーカイブ検索システム|:heavy_minus_sign: No|[test](https://www.da.nsr.go.jp/view/NRA094100036?contents=NRA094100036-001-001)|2024-04?|AMLAD<sup>[[16]](#footnote16)</sup>|
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
 |大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07|→ API v3.0<sup>[[14]](#footnote14)</sup><sup>[[15]](#footnote15)</sup>|
 |大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23||
@@ -184,3 +185,5 @@
 |[東北大学総合知デジタルアーカイブ](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816)|v3|v3 / level2|v2 / level2|:x:|
 |[大阪府立図書館 おおさかeコレクション](https://da.library.pref.osaka.jp/content/detail/02-0000049)|v3|v2 / level2|v2 / level2|:heavy_check_mark:|
 |[大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|v2|v2 / level2|v3 / level2|:x:|
+  
+<a id="footnote16">16</a>: IIIF ManifestはIIIF Presentation API v2＋Universal Viewer拡張だが、Universal Viewer v3/v4では表示できない。
