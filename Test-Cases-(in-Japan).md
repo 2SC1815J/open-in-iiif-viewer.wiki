@@ -70,7 +70,7 @@
 |大学|駒澤大学 電子貴重書庫|:heavy_check_mark: Yes|[test](http://repo.komazawa-u.ac.jp/opac/repository/collections/)|?|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|早稲田大学文化資源データベース 古典籍総合データベース|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%2219%22,%22id%22:%22190573;1%22})|?||
 |大学|早稲田大学文化資源データベース クリップビュー|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/vm-view.html?arg=%7B%22clipping_id%22:%220a72489277f3ea99363d891eee3462a4%22%7D)|?||
-|大学|名古屋大学附属図書館 伊藤圭介文庫|:x: No<sup>|[test](https://libdb.nul.nagoya-u.ac.jp/infolib/meta_pub/G0000009itou)|?|InfoLib|
+|大学|<del>名古屋大学附属図書館 伊藤圭介文庫</del><sup>[[17]](#footnote17)</sup>|:x: No<sup>|[test](https://libdb.nul.nagoya-u.ac.jp/infolib/meta_pub/G0000009itou)|?|InfoLib|
 |大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学|花園大学国際禅学研究所 電子達磨#3|:heavy_check_mark: Yes|[test](http://saku.hanazono.ac.jp/database/shokisen)|2022-09-01|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0<sup>[[15]](#footnote15)</sup>|
@@ -84,6 +84,7 @@
 |大学|法政大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.library.hosei.ac.jp/db/default/detail/253)|2023-12-25|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|筑波大学附属図書館 筑波大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dc.tulips.tsukuba.ac.jp/s/pub_ja/document/rb_15406010069)|2024-03-01|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|東北大学総合知デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816/)|2024-04-04|API v3.0<sup>[[15]](#footnote15)</sup>|
+|大学|東海国立大学機構学術デジタルアーカイブ<sup>[[17]](#footnote17)</sup>|:heavy_check_mark: Yes|[test](https://da.adm.thers.ac.jp/item/g001-20230901-00001)|2024-06-24|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
@@ -187,3 +188,5 @@
 |[大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|v2|v2 / level2|v3 / level2|:x:|
   
 <a id="footnote16">16</a>: IIIF ManifestはIIIF Presentation API v2＋Universal Viewer拡張だが、Universal Viewer v3/v4では表示できない。
+
+<a id="footnote17">17</a>: 名古屋大学附属図書館・名古屋大学博物館所蔵コレクション、岐阜大学学術アーカイブズ所蔵コレクションは「東海国立大学機構学術デジタルアーカイブ」に移行。
