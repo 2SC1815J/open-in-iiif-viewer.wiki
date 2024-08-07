@@ -33,7 +33,7 @@
 |研究機関|文化庁・国立情報学研究所 文化遺産オンライン<sup>[[11]](#footnote11)</sup>|:heavy_minus_sign: No|[test](https://bunka.nii.ac.jp/heritages/heritageorg/550331)|2023-04?||
 |研究機関|国際日本文化研究センター 日文研デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.nichibun.ac.jp/item/003203791)|2024-03-13||
 |大学|慶應義塾大学メディアセンター デジタルコレクション|:heavy_check_mark: Yes|[test](https://dcollections.lib.keio.ac.jp/ja/naraehon/132x-200-3-1)|2017-04-06||
-|大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07||
+|大学|京都大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000125)|2017-09-07|→ API v3.0<sup>[[14]](#footnote14)</sup><sup>[[15]](#footnote15)</sup>|
 |大学|東京大学学術資産等アーカイブズ共用サーバ|:heavy_check_mark: Yes<sup>[[3]](#footnote3)</sup>|[test](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/hyakki/document/fbd0479b-dbb4-4eaa-95b8-f27e1c423e4b)|2018-01-23||
 |大学|島根大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.shimane-u.ac.jp/content/ja/2294)|2018-01-30||
 |大学|高野山大学 高野山アーカイブ|:x: No|[test](https://archives.koyasan-u.ac.jp/view/resource/210003?keyword=)|2018-03-15|AMLAD|
@@ -62,7 +62,7 @@
 |大学|広島大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://dc.lib.hiroshima-u.ac.jp/da/ja/49)|2022-03-16||
 |大学|東京学芸大学教育コンテンツアーカイブ|:heavy_check_mark: Yes|[test](https://d-archive.u-gakugei.ac.jp/item/00078870)|2022-05-09|~~外部不可~~<sup>[[6]](#footnote6)</sup>|
 |大学|山形大学附属博物館制作 三浦新七関連絵葉書アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/miura/postcards/postcard-001-001-00001/)|2022-05-12||
-|大学|東京藝術大学音楽学部大学史史料室 作曲委託関係書類|:x: No|[test](https://archives.geidai.ac.jp/contents/re-composition/)|2022-05-29?|API v3.0|
+|大学|東京藝術大学音楽学部大学史史料室 作曲委託関係書類|:x: No|[test](https://archives.geidai.ac.jp/contents/re-composition/)|2022-05-29?|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学|跡見学園女子大学図書館 百人一首コレクション|:heavy_check_mark: Yes|[test](http://atdailib2.atomi.ac.jp/repo/repository/hyakunin/0000000002/)|?||
 |大学|白百合女子大学図書館 貴重書デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://opac.shirayuri.ac.jp/lib/resources/dspace/41776/)|?||
 |大学|青山学院資料センター 明治期キリスト教関係図書|:heavy_check_mark: Yes|[test](https://www.agulin.aoyama.ac.jp/repo/repository/collections/13401//)|?||
@@ -70,9 +70,9 @@
 |大学|早稲田大学文化資源データベース 古典籍総合データベース|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/detail.html?arg={%22subDB_id%22:%2219%22,%22id%22:%22190573;1%22})|?||
 |大学|早稲田大学文化資源データベース クリップビュー|:heavy_check_mark: Yes|[test](https://archive.waseda.jp/archive/vm-view.html?arg=%7B%22clipping_id%22:%220a72489277f3ea99363d891eee3462a4%22%7D)|?||
 |大学|名古屋大学附属図書館 伊藤圭介文庫|:x: No<sup>|[test](https://libdb.nul.nagoya-u.ac.jp/infolib/meta_pub/G0000009itou)|?|InfoLib|
-|大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29|API v3.0|
+|大学|神戸大学附属図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://da.lib.kobe-u.ac.jp/da/np/0100287421/)|2022-08-29|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学|花園大学国際禅学研究所 電子達磨#3|:heavy_check_mark: Yes|[test](http://saku.hanazono.ac.jp/database/shokisen)|2022-09-01|外部不可<sup>[[6]](#footnote6)</sup>|
-|大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0|
+|大学|大阪大学附属図書館 大阪大学学術情報庫|:heavy_check_mark: Yes|[test](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230)|2022-09-26|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学|大分大学貴重資料デジタルアーカイブ|:heavy_check_mark: Yes<sup>[[12]](#footnote12)</sup>|[test](https://www.lib.oita-u.ac.jp/rarebook_collection/iiif_sentetsu.html)|2022-10-17||
 |大学|鶴見大学図書館蔵仏書・禅籍デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://ribc-archives.tsurumi-u.ac.jp/document/0340327)|2023-01-31||
 |大学|龍谷大学図書館 貴重資料画像データベース|:heavy_check_mark: Yes|[test](https://da.library.ryukoku.ac.jp/page/220645)|2023-03-01||
@@ -82,7 +82,7 @@
 |大学|野上記念法政大学能楽研究所 能楽資料総合デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://nohken-digitalarchives.hosei.ac.jp/documents/17/viewer)|2023-12-12||
 |大学|法政大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.library.hosei.ac.jp/db/default/detail/253)|2023-12-25|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|筑波大学附属図書館 筑波大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dc.tulips.tsukuba.ac.jp/s/pub_ja/document/rb_15406010069)|2024-03-01|外部不可<sup>[[6]](#footnote6)</sup>|
-|大学|東北大学総合知デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816/)|2024-04-04|API v3.0|
+|大学|東北大学総合知デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816/)|2024-04-04|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学・博物館|岡山大学・神奈川県立歴史博物館 近代日本図画手工教科書データベース|:heavy_check_mark: Yes|[test](http://dista.ccsv.okayama-u.ac.jp/ja/book-view/1)|2022-03-06?||
 |大学・公立図書館|同志社大学・京都府立図書館共同事業 京都府立図書館貴重書コレクション|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/2673055100/2673055100100010/mp000001)|2019-03-29|ADEAC|
 |公立図書館|中野区立図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.nakano-library.jp/d_archive/801804270/)|2017-06-01||
@@ -105,7 +105,7 @@
 |公立図書館|河内長野市立図書館 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/kawachinagano-city/catalog/c00001579)|2023-03-01|ADEAC|
 |公立図書館|浜松市立中央図書館 浜松市文化遺産デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/hamamatsu-city/catalog/mp000180-200010)|2023-03-31?|ADEAC|
 |公立図書館|那珂川市図書館 那珂川市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/nakagawa-archive/catalog/mp000001)|2023-03-31|ADEAC|
-|公立図書館|大阪府立図書館 おおさかeコレクション|:heavy_check_mark: Yes|[test](https://da.library.pref.osaka.jp/content/detail/02-0000049)|2024-01-12|API v3.0|
+|公立図書館|大阪府立図書館 おおさかeコレクション|:heavy_check_mark: Yes|[test](https://da.library.pref.osaka.jp/content/detail/02-0000049)|2024-01-12|API v3.0<sup>[[15]](#footnote15)</sup>|
 |公立図書館|横浜市立図書館 デジタルアーカイブ都市横浜の記憶|:heavy_check_mark: Yes|[test](https://archive.lib.city.yokohama.lg.jp/museweb/detail?cls=collect_01&pkey=00012001)|2024-01?|Musetheque, 外部不可<sup>[[6]](#footnote6)</sup>|
 |公文書館|岡山県立記録資料館|:x: No|[test](http://archives.pref.okayama.jp/mirador/)|2017-03-01|InfoLib|
 |公文書館|富山県公文書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://wwwb1.musetheque.jp/toyama_pref_archives/detail?cls=col2&pkey=0000066316)|2023-04-03|Musetheque, ~~外部不可~~<sup>[[6]](#footnote6)</sup>|
@@ -131,7 +131,7 @@
 |地方公共団体|泉佐野市 泉佐野市デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://adeac.jp/izumisano-city/iiif/b001690/b-0169/uv)|2024-03-29|ADEAC|
 |地方公共団体|長野市 長野市デジタルミュージアム|:heavy_check_mark: Yes|[test](https://adeac.jp/nagano-city/iiif/sc00001920/sd00001920i/uv)|2024-04-27|ADEAC|
 |公立文化施設|上田市マルチメディア情報センター 上田市画像アーカイブズ|:heavy_check_mark: Yes|[test](https://iiif.umic.jp/viewerf.html?manifest=https://iiif.umic.jp/ezu/edo-001/manifest.json)|2018-06-14||
-|企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1|
+|企業文化施設|大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー|:heavy_check_mark: Yes|[test](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|2022-02-02|API v3.0/v2.1<sup>[[15]](#footnote15)</sup>|
 |公益財団法人|たましん地域文化財団 デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://trc-adeac.trc.co.jp/WJ11F0/WJJS07U/1392015100/1392015100200010/mp2020gg010001)|2020-11-30|ADEAC|
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
@@ -170,3 +170,17 @@
 <a id="footnote12">12</a>: IIIFビューワ「Mirador」を用いて複数資料を同時に閲覧している場合は正しく動作しない。
 
 <a id="footnote13">13</a>: 国文学研究資料館「新日本古典籍総合データベース」は2023年2月28日に稼働を停止し、2023年3月1日より「国書データベース」に移行。
+
+<a id="footnote14">14</a>: API v2からAPI v3に変更された（時期不明）（2024年8月4日確認）。
+
+<a id="footnote15">15</a>: 画像提供に用いられるIIIF Image APIバージョン／準拠レベルの記述について、IIIF Manifestにおける記述と実際のinfo.jsonの内容とに齟齬のあるケースが見られる（2024年8月7日現在）。
+|サイト|Presentation API|Image API<br>（Manifestに基づく）|Image API<br>（info.jsonに基づく）|齟齬|
+|---|---|---|---|---|
+|[東京藝術大学音楽学部大学史史料室 作曲委託関係書類](https://archives.geidai.ac.jp/contents/re-composition/)|v3|v3 / level2|v3 / level2|:heavy_check_mark:|
+|[大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|v3|v3 / level2|v3 / level2|:heavy_check_mark:|
+|[京都大学貴重資料デジタルアーカイブ](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013653)|v3|v3 / level2|v2 / level1|:x:|
+|[神戸大学附属図書館デジタルアーカイブ](https://da.lib.kobe-u.ac.jp/da/sc/0100404929/)|v3|v3 / level2|v2 / level1|:x:|
+|[大阪大学附属図書館 大阪大学学術情報庫](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230/)|v3|v3 / level2|v2 / level1|:x:|
+|[東北大学総合知デジタルアーカイブ](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816)|v3|v3 / level2|v2 / level2|:x:|
+|[大阪府立図書館 おおさかeコレクション](https://da.library.pref.osaka.jp/content/detail/02-0000049)|v3|v2 / level2|v2 / level2|:heavy_check_mark:|
+|[大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|v2|v2 / level2|v3 / level2|:x:|
