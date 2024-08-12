@@ -80,6 +80,7 @@
 |大学|山口大学図書館 貴重資料デジタルコレクション|:heavy_check_mark: Yes|[test](https://knowledge.lib.yamaguchi-u.ac.jp/rb/1149/images)|2023-03-11?||
 |大学|茨城大学図書館 茨城大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://digitalcollection.lib.ibaraki.ac.jp/nariaki-shokan/001001000001/)|2023-04-05||
 |大学|山形大学附属博物館制作 山形アーカイブ|:heavy_check_mark: Yes|[test](https://cherry.yum-archives.net/yamagata-archive/maps/001-002-00001/)|2023-04-06||
+|大学|明治大学デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://m-archives.meiji.jp/content/detail/LI00000198/)|2023-10-02|API v3.0<sup>[[15]](#footnote15)</sup>|
 |大学|野上記念法政大学能楽研究所 能楽資料総合デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://nohken-digitalarchives.hosei.ac.jp/documents/17/viewer)|2023-12-12||
 |大学|法政大学図書館デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.library.hosei.ac.jp/db/default/detail/253)|2023-12-25|外部不可<sup>[[6]](#footnote6)</sup>|
 |大学|筑波大学附属図書館 筑波大学デジタルコレクション|:heavy_check_mark: Yes|[test](https://dc.tulips.tsukuba.ac.jp/s/pub_ja/document/rb_15406010069)|2024-03-01|外部不可<sup>[[6]](#footnote6)</sup>|
@@ -184,6 +185,7 @@
 |[神戸大学附属図書館デジタルアーカイブ](https://da.lib.kobe-u.ac.jp/da/sc/0100404929/)|v3|v3 / level2|v2 / level1|:x:|
 |[大阪大学附属図書館 大阪大学学術情報庫](https://ir.library.osaka-u.ac.jp/repo/ouka/all/89230/)|v3|v3 / level2|v2 / level1|:x:|
 |[東北大学総合知デジタルアーカイブ](https://touda.tohoku.ac.jp/collection/database/library/public/10030010002816)|v3|v3 / level2|v2 / level2|:x:|
+|[明治大学デジタルアーカイブ](https://m-archives.meiji.jp/content/detail/LI00000198/)|v3|v2 / level2|v2 / level2|:heavy_check_mark:|
 |[大阪府立図書館 おおさかeコレクション](https://da.library.pref.osaka.jp/content/detail/02-0000049)|v3|v2 / level2|v2 / level2|:heavy_check_mark:|
 |[大日本印刷株式会社 秀英体・活版印刷デジタルライブラリー](https://archives.ichigaya-letterpress.jp/library/items/196c01948e81)|v2|v2 / level2|v3 / level2|:x:|
   
