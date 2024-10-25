@@ -139,6 +139,7 @@
 |公益財団法人|渋沢栄一記念財団 渋沢栄一ダイアリー|:heavy_check_mark: Yes|[test](https://shibusawa-dlab.github.io/app1/ad/DKB10001m)|2021-04-23||
 |公益財団法人|東洋文庫 東洋文庫水経注図データベース|:heavy_check_mark: Yes|[test](https://static.toyobunko-lab.jp/suikeichuzu/item/N4E5(a)A2-01)|2021-11-10||
 |公益財団法人|東洋文庫 Toyo Bunko Media Repository|:heavy_check_mark: Yes<sup>[[10]](#footnote10)</sup>|[test](https://app.toyobunko-lab.jp/s/main/document/de1f6dbc-1512-deb4-514e-3f3ac0cbf340)|2022-06-24||
+|認可法人|日本赤十字社 日本赤十字社デジタルアーカイブズ|:heavy_check_mark: Yes|[test](https://adeac.jp/jrcsarchives/viewer/ct10000000100100/hak001_001/)|2024-10-25||
 |特定非営利活動法人|NPO法人ダンスアーカイヴ構想 大野一雄・大野慶人デジタルアーカイヴ|:x: No|[test](https://dance-archive.net/jp/archive/data/pt1.html)|2023-04-01||
 |宗教法人|仁和寺 御室デジタルミュージアムオンライン|N/A|[test](https://ninnaji.jp/news/odm-omuro-digital-museum-online/)|2022-04-01||
 |宗教法人|立正佼成会デジタルアーカイブ|:heavy_check_mark: Yes|[test](https://archive.kosei-kai.or.jp/record/2022-1001-100001-001-001-CIE-11049)|2023-05-11|外部不可<sup>[[6]](#footnote6)</sup>|
